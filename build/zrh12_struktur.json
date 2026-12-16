@@ -1,0 +1,136 @@
+{
+ "monat": {
+  "Sep": {
+   "name": "Personal Sep",
+   "netto": "'Personal Sep'!$I$45",
+   "hlb": "'Personal Sep'!$I$50",
+   "glb": "'Personal Sep'!$I$51",
+   "brutto": "'Personal Sep'!$I$47",
+   "std": [
+    18,
+    29
+   ],
+   "spe": [
+    34,
+    39
+   ],
+   "netto_row": 45,
+   "brutto_row": 47,
+   "hlb_row": 50,
+   "glb_row": 51,
+   "kontroll_row": 52
+  },
+  "Okt": {
+   "name": "Personal Okt",
+   "netto": "'Personal Okt'!$I$45",
+   "hlb": "'Personal Okt'!$I$50",
+   "glb": "'Personal Okt'!$I$51",
+   "brutto": "'Personal Okt'!$I$47",
+   "std": [
+    18,
+    29
+   ],
+   "spe": [
+    34,
+    39
+   ],
+   "netto_row": 45,
+   "brutto_row": 47,
+   "hlb_row": 50,
+   "glb_row": 51,
+   "kontroll_row": 52
+  },
+  "Nov": {
+   "name": "Personal Nov",
+   "netto": "'Personal Nov'!$I$45",
+   "hlb": "'Personal Nov'!$I$50",
+   "glb": "'Personal Nov'!$I$51",
+   "brutto": "'Personal Nov'!$I$47",
+   "std": [
+    18,
+    29
+   ],
+   "spe": [
+    34,
+    39
+   ],
+   "netto_row": 45,
+   "brutto_row": 47,
+   "hlb_row": 50,
+   "glb_row": 51,
+   "kontroll_row": 52
+  }
+ },
+ "glb": {
+  "name": "Grosslastbank Nov-Dez",
+  "netto": "'Grosslastbank Nov-Dez'!$I$47",
+  "hlb": "'Grosslastbank Nov-Dez'!$I$52",
+  "glb": "'Grosslastbank Nov-Dez'!$I$53",
+  "brutto": "'Grosslastbank Nov-Dez'!$I$49",
+  "bloecke": [
+   [
+    19,
+    21
+   ],
+   [
+    26,
+    30
+   ],
+   [
+    35,
+    40
+   ]
+  ],
+  "netto_row": 47,
+  "brutto_row": 49,
+  "hlb_row": 52,
+  "glb_row": 53,
+  "kontroll_row": 54
+ },
+ "uebersicht": {
+  "name": "\u00dcbersicht",
+  "rg_von": 10,
+  "rg_bis": 13,
+  "total_row": 14,
+  "rest_row": 22,
+  "po_top": 28
+ },
+ "spiegel": {
+  "name": "PO-Spiegel",
+  "total_row": 14
+ },
+ "eingaben": {
+  "name": "Eingaben",
+  "po": {
+   "po_hlb_nr": "Eingaben!$C$18",
+   "po_hlb_wert": "Eingaben!$C$19",
+   "po_hlb_pers": "Eingaben!$C$20",
+   "po_hlb_alt": "Eingaben!$C$21",
+   "po_glb_nr": "Eingaben!$C$22",
+   "po_glb_wert": "Eingaben!$C$23",
+   "po_glb_pers": "Eingaben!$C$24",
+   "po_glb_alt": "Eingaben!$C$25"
+  },
+  "rg": {
+   "mwst": "Eingaben!$C$29",
+   "datum": "Eingaben!$C$30",
+   "frist": "Eingaben!$C$31",
+   "iban": "Eingaben!$C$32",
+   "rg01": "Eingaben!$C$33",
+   "rg02": "Eingaben!$C$34",
+   "rg03": "Eingaben!$C$35",
+   "rg04": "Eingaben!$C$36"
+  },
+  "rahmen": "Eingaben!$C$26",
+  "mwst": "Eingaben!$C$29",
+  "emp": {
+   "Firma": "Eingaben!$C$9",
+   "Adresse": "Eingaben!$C$10",
+   "PLZ und Ort": "Eingaben!$C$11",
+   "Land": "Eingaben!$C$12",
+   "UID / MWST-Nummer": "Eingaben!$C$13",
+   "Ansprechpartner": "Eingaben!$C$14",
+   "E-Mail Rechnung": "Eingaben!$C$15"
+  }
+ }
+}

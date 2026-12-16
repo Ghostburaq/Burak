@@ -55,3 +55,24 @@ def mark_placeholders(table):
 def band(d, text, prefix=None, dark=True):
     """d.band, aber ohne Seitenumbruch mitten im Band."""
     return nosplit(d.band(text, prefix=prefix, dark=dark))
+
+
+def keep_together(table):
+    """Haelt eine Tabelle auf einer Seite: alle Zeilen ausser der letzten bekommen
+    keepNext, dazu die Ueberschrift davor. Wirkt nur, wenn die Tabelle auf eine
+    Seite passt; ist sie laenger, bricht sie wie bisher."""
+    nosplit(table)
+    zeilen = table.rows
+    for row in zeilen[:-1]:
+        for cell in row.cells:
+            for p in cell.paragraphs:
+                p.paragraph_format.keep_with_next = True
+    # Absatz unmittelbar vor der Tabelle, meist die Ueberschrift
+    vor = table._tbl.getprevious()
+    if vor is not None and vor.tag == qn("w:p"):
+        pPr = vor.find(qn("w:pPr"))
+        if pPr is None:
+            pPr = OxmlElement("w:pPr"); vor.insert(0, pPr)
+        if pPr.find(qn("w:keepNext")) is None:
+            pPr.append(OxmlElement("w:keepNext"))
+    return table
